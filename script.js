@@ -1,6 +1,6 @@
 const socket = io("http://localhost:4000");
 
-const userId = "143";
+const userId = "1";
 
 document.addEventListener("DOMContentLoaded", () => {
   console.log("DOM loaded");
